@@ -1,0 +1,18 @@
+{
+  "name": "hello-world",
+  "description": "Hello World Python script",
+  "version": "0.1.0",
+  "repository": "https://github.com/your-org/your-plugin-repo.git",
+  "params": {
+    "subject": {
+      "label": "Subject",
+      "default": "world"
+    }
+  },
+  "output": [
+    {
+      "key": "text",
+      "label": "Text"
+    }
+  ]
+}

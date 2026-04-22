@@ -1,0 +1,17 @@
+{
+  "name": "hello-world-pwsh",
+  "description": "Hello World PowerShell script",
+  "version": "0.1.0",
+  "repository": "https://github.com/your-org/your-plugin-repo.git",
+  "runtime": "powershell",
+  "params": {
+    "Name": {
+      "label": "Name",
+      "default": "T365"
+    },
+    "Count": {
+      "label": "Count",
+      "default": "3"
+    }
+  }
+}
